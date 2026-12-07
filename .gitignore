@@ -1,0 +1,16 @@
+# Game data and derived binaries must never be committed
+*.rpf
+*.bin
+*.psin
+*.xvd
+packs_names.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Logs and scratch
+*.log
+*.tmp
